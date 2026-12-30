@@ -27,7 +27,7 @@ import yaml
 
 DATA_DIR = Path(os.path.expanduser("~/.wechat-article-collector"))
 SESSION_PATH = DATA_DIR / "weread_session.yaml"
-LIC_PATH = Path(r"D://WorkBuddy//2026-11-27-10-42-46//we-mp-rss//data//wx.lic")
+LIC_PATH = Path(r"<session_dir>\we-mp-rss\data\wx.lic")
 MONITOR_DIR = Path(r"<session_dir>\monitor")
 PROGRESS_PATH = MONITOR_DIR / "history_reports" / "wemp_history_progress.json"
 LOG_PATH = MONITOR_DIR / "history_reports" / "wemp_history.log"
