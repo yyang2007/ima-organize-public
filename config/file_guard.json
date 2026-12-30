@@ -1,0 +1,25 @@
+{
+ "size_limit_bytes": 52428800,
+ "size_limit_note": "50 MiB = 52428800 字节；严格大于才拒绝（边界值放行）。",
+ "known_large_note": "七个已知历史大文件（14–49 MB，均低于 50 MiB 大小阈值）。大小阈值无法捕获它们，故按明确 denylist 召回；回放测试证明捕获率。路径相对仓库根，posix 风格。",
+ "known_large_files": [
+  "_automation_runs/2026-12-09/db_backup_before_add_accounts.db",
+  "data/monitor/backups/db_before_daily_2accts_20261208_195601.db",
+  "data/monitor/backups/db_before_2accts_20261208_121228.db",
+  "data/monitor/backups/db_before_aicodecell_20261208_114528.db",
+  "_automation_runs/2026-12-10/we-mp-rss_server.log",
+  "_automation_runs/2026-12-06/8001_server.log",
+  "data/monitor/backups/db_before_badurl_fix_20261129_213137.db"
+ ],
+ "scratch_script_note": "一次性脚本（诊断/探针/analyze/apply 中间版本）不得新增在 scripts/tools 顶层；历史已跟踪者属欠账只 WARN。允许落点：_automation_runs/<日期>/ 或 scripts/tools/_scratch/。前缀是唯一来源，防 replay 假绿。",
+ "scratch_script_prefixes": [
+  "_tools_",
+  "analyze",
+  "apply",
+  "deep_dig",
+  "diag",
+  "dump_",
+  "fetch_",
+  "probe_"
+ ]
+}

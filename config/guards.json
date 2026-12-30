@@ -1,0 +1,7 @@
+{
+ "token_url_cutoff": "2026-12-12",
+ "budget_protect": 400,
+ "max_token_urls_hist": 400,
+ "root_flat_uncat_tolerate": 3,
+ "root_flat_uncat_tolerate_note": "3 条为「微信公众平台」未解析终态（无 og:url、无 confirm 链接可修），非积压；判定口径：在途 > 3 且当日入库 0 条（即开工前）才提示先清空未分类，只出 WARN 不出 FAIL"
+}

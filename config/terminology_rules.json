@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "scope": [
+    "AGENTS.md",
+    "_index.md",
+    "docs/adr/*.md",
+    "docs/agents/*.md",
+    "docs/*.md"
+  ],
+  "skip_line_contains": [
+    "沿用旧称",
+    "禁止用「配额」单独指代"
+  ],
+  "rules": [
+    {"phrase": "归档库", "replace": "目标库"},
+    {"phrase": "语义规则表", "replace": "规则表"},
+    {"phrase": "分类规则表", "replace": "规则表"},
+    {"phrase": "主事实源", "replace": "记录事实源或域事实源"},
+    {"phrase": "唯一事实源", "replace": "域事实源"},
+    {"phrase": "唯一数据源", "replace": "域事实源"},
+    {"phrase": "归档快照", "replace": "归档副本"},
+    {"phrase": "写网关", "replace": "写入网关"},
+    {"phrase": "写通道", "replace": "写入网关"},
+    {"phrase": "收件库", "replace": "未分类库"},
+    {"phrase": "暂存库", "replace": "未分类库"},
+    {"phrase": "兜底配额", "replace": "抽样配额"},
+    {"phrase": "日配额", "replace": "调用预算上限"},
+    {"phrase": "官方配额", "replace": "官方限流"},
+    {"phrase": "450 配额", "replace": "调用预算上限"},
+    {"phrase": "未解析条目", "replace": "根目录残留"},
+    {"phrase": "裸 URL 数", "replace": "根目录残留"},
+    {"phrase": "内部数值 ID", "replace": "知识库编号（内部）"},
+    {"phrase": "知识库 ID", "replace": "知识库编号"},
+    {"phrase": "永久长链", "replace": "长链"},
+    {"phrase": "永久链", "replace": "长链"},
+    {"phrase": "mp 短链", "replace": "token 链"},
+    {"phrase": "伪链接", "replace": "reviewId 伪链"},
+    {"phrase": "稳定键", "replace": "三元组"},
+    {"phrase": "规则路由", "replace": "规则匹配"},
+    {"phrase": "搬移", "replace": "归位"},
+    {"phrase": "搬迁", "replace": "归位"},
+    {"phrase": "解析成功", "replace": "og:url 已解析或已解析"}
+  ]
+}

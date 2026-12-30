@@ -1,0 +1,4 @@
+# Python sources: normalize to LF in the index, check out as CRLF on Windows.
+# Avoids "LF will be replaced by CRLF" warnings for newly created files.
+.gitattributes text eol=crlf
+*.py text eol=crlf

@@ -1,0 +1,15 @@
+{
+ "batch": "H01",
+ "frame_type": "history_moves",
+ "built_at": "2026-12-13T02:08:38",
+ "baseline_frozen_at": "2026-12-13T01:57:43",
+ "baseline_full": false,
+ "n_requested": 40,
+ "n_got": 40,
+ "n_short_of_min": 0,
+ "sufficient_for_adr": true,
+ "seed": 20261214,
+ "rules_version": 6,
+ "rules_sha": "synthetic",
+ "bias_note": "synthetic public-repo fixture; blind labels intentionally empty"
+}

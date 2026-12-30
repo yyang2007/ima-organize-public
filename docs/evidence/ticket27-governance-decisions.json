@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "captured_at": "2026-12-14T00:00:00+08:00",
+  "source_of_truth": "GitHub issue URL + id captured via gh; titles are snapshot evidence, not hardcoded expectations",
+  "refresh": {
+    "command": "python scripts/tools/refresh_governance_decisions.py --check",
+    "write_command": "python scripts/tools/refresh_governance_decisions.py --write",
+    "tool": "gh",
+    "note": "Online refresh is optional and was not executed in the offline review environment."
+  },
+  "research_issues_excluded": [10, 11, 12, 13, 14],
+  "decisions": [
+    {
+      "id": 15,
+      "source": "https://github.com/yyang2007/ima-organize/issues/15",
+      "title": "数据库备份保留决策"
+    },
+    {
+      "id": 16,
+      "source": "https://github.com/yyang2007/ima-organize/issues/16",
+      "title": "日志保留决策"
+    },
+    {
+      "id": 17,
+      "source": "https://github.com/yyang2007/ima-organize/issues/17",
+      "title": "CI runner 选择决策"
+    },
+    {
+      "id": 18,
+      "source": "https://github.com/yyang2007/ima-organize/issues/18",
+      "title": "Playwright 正式依赖决策"
+    },
+    {
+      "id": 19,
+      "source": "https://github.com/yyang2007/ima-organize/issues/19",
+      "title": "环境治理实施顺序与验收标准"
+    }
+  ]
+}

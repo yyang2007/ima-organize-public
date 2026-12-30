@@ -1,0 +1,27 @@
+{
+  "schema_version": "spec28-topic-targets/v1",
+  "provenance": {
+    "folder_ids": "scripts/tools/topic_review.py:26-40 (F15)",
+    "rule_targets": "data/gold/spec28_topic_rules_candidate.json rules[0:2] (#30)",
+    "dst_kb": "scripts/tools/topic_move.py:23 (DST_KB=ima_kb_GrVOB3CL)",
+    "schema_note": "#33 move_topics.py --target-map"
+  },
+  "topics": {
+    "Orca": {
+      "dst_kb": "ima_kb_GrVOB3CL",
+      "dst_folder_id": "folder_7537212321197693",
+      "dst_folder_name": "Orca 实战",
+      "rule_target": "① AI编程与开发工具||①.1.1 工具实测与开源项目",
+      "keywords": ["orca", "orca bots", "orca acp", "豆包 acp", "worktree"],
+      "exclude_keywords": ["虎鲸", "格陵兰鲨", "greenland", "小头睡鲨", "shark", "whale", "海兽", "鲨"]
+    },
+    "土豆姐": {
+      "dst_kb": "ima_kb_GrVOB3CL",
+      "dst_folder_id": "folder_7537212325381536",
+      "dst_folder_name": "土豆姐方法论",
+      "rule_target": "① AI编程与开发工具||①.4 提示词工程与方法论",
+      "keywords": ["土豆姐", "土豆女神", "lauren tan", "劳伦", "poteto", "pstack", "grok bot", "grokbot"],
+      "exclude_keywords": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "write-bypass-allowlist/v1",
+  "note": "spec #34 / issue #38/#36: import_urls 与 state.imported 由 V1 网关收口；V3（#36）已退役全部直调 move_knowledge 的生产入口（topic_move.py / classify_settle.py / reorganize 写模式 / _tools_1111 写模式），仅保留不可达的历史代码供审阅。网关 scripts/tools/write_gateway.py 自动豁免；归位编排 scripts/tools/relocation.py 只经网关 move_item，无 API 字面量。",
+  "allow": [
+    {
+      "path": "scripts/monitor/ima_sync.js",
+      "patterns": ["state.imported"],
+      "reason": "md 上传路径不在 V1 范围（issue #38 明确至少 URL 入库路径不得直调 import_urls；该路径已退役并指向网关）",
+      "todo": "V4: ima_sync.js md 上传的 state.imported 写入经网关台账收口"
+    },
+    {
+      "path": "scripts/tools/move_topics.py",
+      "patterns": ["state.imported"],
+      "reason": "spec28 #33 只读 seam：plan 不写 IMA，execute 只写 out-dir 的 state_after.json 副本与 url_ledger，从不改写真实 state；spec #34 归位生产路径改用 relocation.py + write_gateway",
+      "todo": ""
+    },
+    {
+      "path": "scripts/tools/verify_pipeline.py",
+      "patterns": ["state.imported"],
+      "reason": "--self-test 内存合成夹具 imported[fake]=...，不落盘",
+      "todo": ""
+    },
+    {
+      "path": "scripts/reorganize/reorganize.py",
+      "patterns": ["move_knowledge"],
+      "reason": "历史 reorg/update/sort 写入模式已退役（main 对这三模式直接 exit 2），仅 verify 只读可用；函数体为不可达审阅残留，无账外写入",
+      "todo": ""
+    },
+    {
+      "path": "scripts/tools/gold_holdout.py",
+      "patterns": ["move_knowledge"],
+      "reason": "报告字段说明文本，非 IMA 调用（move_knowledge 会重写 media_id 的注释性文案）",
+      "todo": ""
+    }
+  ]
+}

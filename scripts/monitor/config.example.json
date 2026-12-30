@@ -1,0 +1,18 @@
+{
+  "accounts": [
+    {
+      "name": "示例公众号",
+      "wechat_id": ""
+    }
+  ],
+  "knowledge_base": {
+    "kb_id": "ima_kb_Mxs0ZWG3",
+    "kb_name": "未分类"
+  },
+  "schedule": "每天 08:30",
+  "weread_new_accounts": {
+    "stage0_write_enabled": true,
+    "note": "2026-12-30 用户授权打开新号自动回填写入闸门；所有写入仍经 write_gateway，受 config/pause.json 与每日有界切片上限约束。"
+  },
+  "note": "每个账号支持 name（公众号昵称）和 wechat_id（微信号）两个字段，至少填一个，两个都填时优先用 name 搜索、用 wechat_id 校验归属。添加示例：\"accounts\": [{\"name\": \"机器之心\", \"wechat_id\": \"\"}]，保存后下次运行自动生效。"
+}

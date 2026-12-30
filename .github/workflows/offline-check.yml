@@ -1,0 +1,51 @@
+name: Offline checks
+
+# GitHub-hosted Linux runner only. No online gate, no credentials, no external
+# business calls. Untrusted pull requests receive a read-only token only.
+on:
+  push:
+    branches:
+      - main
+      - integration/**
+      - ticket/**
+      - acceptance/**
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: Unified offline gate (Ubuntu)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run unified offline check
+        run: python scripts/tools/check_all.py
+
+  unit-tests:
+    name: Unit tests (Ubuntu)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install test dependencies
+        run: python -m pip install --disable-pip-version-check requests pyyaml
+      - name: Run unit tests
+        run: python -m unittest discover -s scripts/tests -p "test_*.py"

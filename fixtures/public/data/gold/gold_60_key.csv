@@ -1,0 +1,61 @@
+﻿序号,media_id,抽样一级,规则预测一级,规则预测二级,是否兜底,来源
+G001,wechatarticle_demo_0001,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G002,wechatarticle_demo_0002,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G003,wechatarticle_demo_0003,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G004,wechatarticle_demo_0004,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G005,wechatarticle_demo_0005,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G006,wechatarticle_demo_0006,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G007,wechatarticle_demo_0007,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G008,wechatarticle_demo_0008,①,① AI编程与开发工具,①.1.1 工具实测与开源项目,0,synthetic
+G009,wechatarticle_demo_0009,①,① AI编程与开发工具,①.2 MCP与开发工具链,0,synthetic
+G010,wechatarticle_demo_0010,①,① AI编程与开发工具,①.2 MCP与开发工具链,0,synthetic
+G011,wechatarticle_demo_0011,①,① AI编程与开发工具,①.2 MCP与开发工具链,0,synthetic
+G012,wechatarticle_demo_0012,①,① AI编程与开发工具,①.2 MCP与开发工具链,0,synthetic
+G013,wechatarticle_demo_0013,②,② 大模型与深度学习,②.6 DEEPSEEK,0,synthetic
+G014,wechatarticle_demo_0014,②,② 大模型与深度学习,②.2 计算机视觉,0,synthetic
+G015,wechatarticle_demo_0015,②,② 大模型与深度学习,②.2 计算机视觉,0,synthetic
+G016,wechatarticle_demo_0016,②,② 大模型与深度学习,②.2 计算机视觉,0,synthetic
+G017,wechatarticle_demo_0017,②,② 大模型与深度学习,②.2 计算机视觉,0,synthetic
+G018,wechatarticle_demo_0018,②,② 大模型与深度学习,②.2 计算机视觉,0,synthetic
+G019,wechatarticle_demo_0019,②,② 大模型与深度学习,②.1 LLM基础与RAG,0,synthetic
+G020,wechatarticle_demo_0020,②,② 大模型与深度学习,②.1 LLM基础与RAG,0,synthetic
+G021,wechatarticle_demo_0021,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G022,wechatarticle_demo_0022,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G023,wechatarticle_demo_0023,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G024,wechatarticle_demo_0024,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G025,wechatarticle_demo_0025,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G026,wechatarticle_demo_0026,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G027,wechatarticle_demo_0027,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G028,wechatarticle_demo_0028,③,③ 机器学习与数据科学,③.2 传统ML算法,0,synthetic
+G029,wechatarticle_demo_0029,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G030,wechatarticle_demo_0030,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G031,wechatarticle_demo_0031,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G032,wechatarticle_demo_0032,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G033,wechatarticle_demo_0033,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G034,wechatarticle_demo_0034,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G035,wechatarticle_demo_0035,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G036,wechatarticle_demo_0036,④,④ 后端架构与基础设施,④.1 缓存与消息队列,0,synthetic
+G037,wechatarticle_demo_0037,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G038,wechatarticle_demo_0038,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G039,wechatarticle_demo_0039,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G040,wechatarticle_demo_0040,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G041,wechatarticle_demo_0041,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G042,wechatarticle_demo_0042,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G043,wechatarticle_demo_0043,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G044,wechatarticle_demo_0044,⑤,⑤ 投资量化与 AI 金融,⑤.1 量化策略与回测,0,synthetic
+G045,wechatarticle_demo_0045,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G046,wechatarticle_demo_0046,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G047,wechatarticle_demo_0047,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G048,wechatarticle_demo_0048,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G049,wechatarticle_demo_0049,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G050,wechatarticle_demo_0050,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G051,wechatarticle_demo_0051,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G052,wechatarticle_demo_0052,⑥,⑥ 个人笔记与思维方法,⑥.6.1 语文与作文,0,synthetic
+G053,wechatarticle_demo_0053,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G054,wechatarticle_demo_0054,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G055,wechatarticle_demo_0055,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G056,wechatarticle_demo_0056,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G057,wechatarticle_demo_0057,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G058,wechatarticle_demo_0058,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G059,wechatarticle_demo_0059,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic
+G060,wechatarticle_demo_0060,⑦,⑦ 政府审计与财务合规,⑦.5 财会税务与内控管理,0,synthetic

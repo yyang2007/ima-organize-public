@@ -1,0 +1,19 @@
+{
+  "name": "ima-organize",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright 稳定锁定依赖声明（ticket #26 / spec #20）。依赖安装与浏览器安装分离。",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "deps:install": "npm ci --ignore-scripts",
+    "browser:install": "node node_modules/playwright-core/cli.js install chromium",
+    "verify:pw": "node scripts/tools/verify_pw_migration.cjs",
+    "test:pw": "node --test scripts/tests/test_pw_migration.test.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

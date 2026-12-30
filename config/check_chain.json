@@ -1,0 +1,11 @@
+{
+  "repo_root": "..",
+  "paths": {
+    "state": "fixtures/check_chain/state.json",
+    "reorg": "fixtures/check_chain/reorg.json",
+    "rules": "scripts/monitor/classify_rules.json",
+    "guards": "config/guards.json",
+    "gold_dir": "data/gold",
+    "kb_baseline": "scripts/tools/kb_baseline.json"
+  }
+}

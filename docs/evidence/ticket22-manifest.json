@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "source_files": 14,
+  "unique_snapshots": [
+    {
+      "archive_path": "db_backup_before_add_accounts.db",
+      "source_path": "_automation_runs/2026-12-09/db_backup_before_add_accounts.db",
+      "sha256": "9ec19d8ce38efca91167775e153deafd8568642f70da4bb67b35b48cc331dd33",
+      "bytes": 49115136,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 18,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 1175,
+        "message_tasks": 0
+      },
+      "members": [
+        "_automation_runs/2026-12-09/db_backup_before_add_accounts.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_2accts_20261208_121228.db",
+      "source_path": "data/monitor/backups/db_before_2accts_20261208_121228.db",
+      "sha256": "7e4b1380a0251f8a194f5b0412a23b68ec203cd524a0634738d0cdb3b9608a89",
+      "bytes": 43450368,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 14,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 1102,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_2accts_20261208_121228.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_aicodecell_20261208_114528.db",
+      "source_path": "data/monitor/backups/db_before_aicodecell_20261208_114528.db",
+      "sha256": "839c48249224b1a19a733fc119801e3ed975a80f5c76c898fedcbaa00269dfc5",
+      "bytes": 38793216,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 13,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 1062,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_aicodecell_20261208_114528.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_badurl_fix_20261129_113804.db",
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_113804.db",
+      "sha256": "192d4e19058a3dda6f6effb3f55f05cd73afa9b48974f4933cbf0b341a4c6b5c",
+      "bytes": 12566528,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 10,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 592,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_113804.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_badurl_fix_20261129_114150.db",
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "bytes": 12189696,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 10,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 571,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115101.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115123.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115932.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115939.db"
+      ],
+      "redundant_members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_115101.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115123.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115932.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115939.db"
+      ],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_badurl_fix_20261129_120016.db",
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_120016.db",
+      "sha256": "cd963bb84a294123e9e71ea16855f39a36699958f89b63546b8358aef44edaa6",
+      "bytes": 13099008,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 10,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 592,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_120016.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_badurl_fix_20261129_135840.db",
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_135840.db",
+      "sha256": "c3afb2401604e900a186fbdaef736195cbe3809e01b5b3bac9889ddd42c79a72",
+      "bytes": 13099008,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 10,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 592,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_135840.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_135944.db"
+      ],
+      "redundant_members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_135944.db"
+      ],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_badurl_fix_20261129_213137.db",
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_213137.db",
+      "sha256": "d040c209d540fbd15c1dd859831287e59590344e2cc7551054e3f56f88072c14",
+      "bytes": 14479360,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 12,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 617,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_213137.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    },
+    {
+      "archive_path": "db_before_daily_2accts_20261208_195601.db",
+      "source_path": "data/monitor/backups/db_before_daily_2accts_20261208_195601.db",
+      "sha256": "7d3dbc133cc94e4dbbed6024c5e28726b829ced81509f67f218d3d4655bc1ccf",
+      "bytes": 45457408,
+      "integrity_check": "ok",
+      "tables": [
+        "access_keys",
+        "articles",
+        "cascade_nodes",
+        "cascade_sync_logs",
+        "cascade_task_allocations",
+        "config_management",
+        "feeds",
+        "filter_rules",
+        "message_tasks",
+        "message_tasks_logs",
+        "tags",
+        "users"
+      ],
+      "table_count": 12,
+      "row_counts": {
+        "cascade_sync_logs": 0,
+        "cascade_task_allocations": 0,
+        "message_tasks_logs": 0,
+        "config_management": 0,
+        "filter_rules": 0,
+        "access_keys": 0,
+        "tags": 0,
+        "feeds": 15,
+        "users": 1,
+        "cascade_nodes": 0,
+        "articles": 1126,
+        "message_tasks": 0
+      },
+      "members": [
+        "data/monitor/backups/db_before_daily_2accts_20261208_195601.db"
+      ],
+      "redundant_members": [],
+      "archive_status": "pending_manual_confirmation"
+    }
+  ],
+  "byte_redundant_copies": [
+    {
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_115101.db",
+      "duplicate_of": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "retention": "exit_long_term_retention_pending_confirmation"
+    },
+    {
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_115123.db",
+      "duplicate_of": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "retention": "exit_long_term_retention_pending_confirmation"
+    },
+    {
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_115932.db",
+      "duplicate_of": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "retention": "exit_long_term_retention_pending_confirmation"
+    },
+    {
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_115939.db",
+      "duplicate_of": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "retention": "exit_long_term_retention_pending_confirmation"
+    },
+    {
+      "source_path": "data/monitor/backups/db_before_badurl_fix_20261129_135944.db",
+      "duplicate_of": "data/monitor/backups/db_before_badurl_fix_20261129_135840.db",
+      "sha256": "c3afb2401604e900a186fbdaef736195cbe3809e01b5b3bac9889ddd42c79a72",
+      "retention": "exit_long_term_retention_pending_confirmation"
+    }
+  ],
+  "redundancy_groups": [
+    {
+      "sha256": "272195634359713980144eafac8fa7c5f10b3091b02fa3771a75f7cff47ce74c",
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_114150.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115101.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115123.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115932.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_115939.db"
+      ],
+      "keep_one_for_archive": "data/monitor/backups/db_before_badurl_fix_20261129_114150.db"
+    },
+    {
+      "sha256": "c3afb2401604e900a186fbdaef736195cbe3809e01b5b3bac9889ddd42c79a72",
+      "members": [
+        "data/monitor/backups/db_before_badurl_fix_20261129_135840.db",
+        "data/monitor/backups/db_before_badurl_fix_20261129_135944.db"
+      ],
+      "keep_one_for_archive": "data/monitor/backups/db_before_badurl_fix_20261129_135840.db"
+    }
+  ],
+  "retention": {
+    "unique_snapshots_months": 12,
+    "review": "annual_integrity_and_sampled_restore",
+    "extension": "open_audit_or_investigation_until_closed",
+    "archive_location": "pending_manual_confirmation",
+    "encryption": "pending_manual_confirmation",
+    "sensitivity": "pending_manual_confirmation"
+  },
+  "references": [
+    "https://github.com/yyang2007/ima-organize/issues/10",
+    "https://github.com/yyang2007/ima-organize/issues/15",
+    "https://github.com/yyang2007/ima-organize/issues/20",
+    "https://github.com/yyang2007/ima-organize/issues/22"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "baseline": [
+    "_automation_runs/2026-12-01/count_folder.py",
+    "_automation_runs/2026-12-01/list_root.py",
+    "_automation_runs/2026-12-06/list_uncat_root.py",
+    "_automation_runs/2026-12-06/structure_check.py",
+    "_automation_runs/2026-12-10/_step4_continue.py",
+    "_automation_runs/2026-12-12/do_weread_login.py",
+    "_automation_runs/2026-12-12/do_weread_login_long.py",
+    "_automation_runs/2026-12-25_bulk/bulk_lib.py",
+    "_automation_runs/2026-12-25_bulk/bulk_runner.py",
+    "_automation_runs/2026-12-25_canary/canary_plan.py",
+    "_automation_runs/2026-12-25_inventory/refresh_inventory.py",
+    "_automation_runs/2026-12-26_new_accounts_continuation/finish_all_and_reconcile.py",
+    "_automation_runs/2026-12-26_new_accounts_continuation/monitor_continuation.py",
+    "_automation_runs/2026-12-26_new_accounts_continuation/plan_b_md_backfill.py",
+    "_automation_runs/2026-12-26_new_accounts_continuation/run_continuation.py",
+    "_automation_runs/2026-12-27_quota_guard/safe_stop_runner.py",
+    "scripts/tools/exception_policy.py",
+    "scripts/tools/weread_qr_poll.py",
+    "scripts/tools/weread_qr_poll2.py",
+    "scripts/tools/weread_quota_guard.py",
+    "scripts/tools/write_gateway.py"
+  ]
+}

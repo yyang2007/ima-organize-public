@@ -1,0 +1,45 @@
+# 本地数据库备份，不随仓库分发
+data/monitor/backups/*.db
+_automation_runs/**/db.db.bak_*
+
+# ticket #26：npm ci 生成的依赖目录不回填版本控制（已跟踪的 _pw_probe/node_modules 停跟踪另行人工确认）
+node_modules/
+
+# 字节码缓存不纳入版本控制（file_guard BYTECODE_CACHE）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 以下为历史大文件，暂不停跟踪（保持注释，启用前需 git rm --cached）
+# _automation_runs/2026-12-09/db_backup_before_add_accounts.db
+# data/monitor/backups/db_before_daily_2accts_20261208_195601.db
+# data/monitor/backups/db_before_2accts_20261208_121228.db
+# data/monitor/backups/db_before_aicodecell_20261208_114528.db
+# _automation_runs/2026-12-10/we-mp-rss_server.log
+# _automation_runs/2026-12-06/8001_server.log
+# data/monitor/backups/db_before_badurl_fix_20261129_213137.db
+
+# 测试临时目录（TemporaryDirectory(dir=ROOT) 在仓库根创建的 tmp*）
+tmp*/
+
+# ---------------------------------------------------------------------------
+# 本地运行数据与个人配置（不进版本控制；公开库只保留 fixtures/public 下的脱敏快照）
+# ---------------------------------------------------------------------------
+_automation_runs/
+data/
+outputs/
+_pw_probe/
+.workbuddy/memory/
+scripts/monitor/config.json
+config/pause.json
+scripts/tools/_scratch/
+docs/evidence/*
+!docs/evidence/ticket22-manifest.json
+!docs/evidence/ticket24-offline-ci.md
+!docs/evidence/ticket24-online-gate-plan.md
+!docs/evidence/ticket27-consistency.md
+!docs/evidence/ticket27-governance-decisions.json
+*.bak_*
+*.bak
+*.miora

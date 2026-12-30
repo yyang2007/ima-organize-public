@@ -1,0 +1,303 @@
+{
+  "repo_root": "..",
+  "check_chain": {
+    "config": "config/check_chain.json"
+  },
+  "syntax": {
+    "files": [
+      "scripts/tools/_check_common.py",
+      "scripts/tools/check_all.py",
+      "scripts/tools/check_chain.py",
+      "scripts/tools/file_guard.py",
+      "scripts/tools/gold_eval.py",
+      "scripts/tools/log_governance.py",
+      "scripts/tools/recount_pipeline.py",
+      "scripts/tools/rule_router.py",
+      "scripts/tools/refresh_governance_decisions.py",
+      "scripts/tools/verify_pipeline.py",
+      "scripts/tools/write_gateway.py",
+      "scripts/tools/relocation.py",
+      "scripts/tools/build_mapping.py",
+      "scripts/tools/check_write_bypass.py",
+      "scripts/tools/enumerate_weread_readonly.py",
+      "scripts/tools/weread_auth.py",
+      "scripts/tools/check_terms.py",
+      "scripts/tools/verify_sync.py",
+      "scripts/tools/seed_weread_db_articles.py",
+      "scripts/tools/check_ticket_body.py",
+      "scripts/tools/pipeline_status.py",
+      "scripts/tools/run_status.py",
+      "scripts/tools/run_tests.py",
+      "scripts/tools/tmp_path.py",
+      "scripts/tools/backfill_weread_gaps.py",
+      "scripts/tools/daily_run.py",
+      "scripts/tools/exception_policy.py",
+      "scripts/tools/online_acceptance.py",
+      "scripts/tools/weread_common.py",
+      "scripts/tools/weread_credentials.py",
+      "scripts/tools/weread_quota_guard.py",
+      "scripts/tools/weread_probe_guard.py",
+      "scripts/tools/weread_response.py",
+      "scripts/tools/longrun_code_guard.py",
+      "scripts/tools/weread_bounded_slice.py",
+      "scripts/tools/weread_slice_runner.py",
+      "scripts/tools/weread_reconcile.py",
+      "scripts/tools/weread_stage0.py",
+      "scripts/tools/ledger_repair.py",
+      "scripts/tests/test_check_all.py",
+      "scripts/tests/test_write_gateway.py",
+      "scripts/tests/test_relocation.py",
+      "scripts/tests/test_check_terms.py",
+      "scripts/tests/test_verify_sync.py",
+      "scripts/tests/test_check_ticket_body.py",
+      "scripts/tests/test_pipeline_status.py",
+      "scripts/tests/test_run_status.py",
+      "scripts/tests/test_run_tests.py",
+      "scripts/tests/test_tmp_path.py",
+      "scripts/tests/test_weread_backfill.py",
+      "scripts/tests/test_daily_run.py",
+      "scripts/tests/test_exception_policy.py",
+      "scripts/tests/test_weread_bounded_slice.py",
+      "scripts/tests/test_weread_common.py",
+      "scripts/tests/test_weread_credentials.py",
+      "scripts/tests/test_weread_slice_runner.py",
+      "scripts/tests/test_weread_reconcile.py",
+      "scripts/tests/test_weread_stage0.py",
+      "scripts/tests/test_weread_quota_guard.py",
+      "scripts/tests/test_weread_probe_guard.py",
+      "scripts/tests/test_weread_response.py",
+      "scripts/tests/test_longrun_code_guard.py",
+      "scripts/tests/test_longrun_fingerprint.py",
+      "scripts/tests/test_seed_weread_db_articles.py",
+      "scripts/tests/test_ledger_repair.py",
+      "scripts/tools/weekly_reports.py"
+    ]
+  },
+  "imports": {
+    "modules": [
+      "scripts/tools/_check_common.py",
+      "scripts/tools/check_chain.py",
+      "scripts/tools/file_guard.py",
+      "scripts/tools/gold_eval.py",
+      "scripts/tools/log_governance.py",
+      "scripts/tools/recount_pipeline.py",
+      "scripts/tools/rule_router.py",
+      "scripts/tools/refresh_governance_decisions.py",
+      "scripts/tools/verify_pipeline.py",
+      "scripts/tools/write_gateway.py",
+      "scripts/tools/relocation.py",
+      "scripts/tools/check_write_bypass.py",
+      "scripts/tools/enumerate_weread_readonly.py",
+      "scripts/tools/weread_auth.py",
+      "scripts/tools/check_terms.py",
+      "scripts/tools/verify_sync.py",
+      "scripts/tools/seed_weread_db_articles.py",
+      "scripts/tools/check_ticket_body.py",
+      "scripts/tools/pipeline_status.py",
+      "scripts/tools/run_status.py",
+      "scripts/tools/run_tests.py",
+      "scripts/tools/tmp_path.py",
+      "scripts/tools/backfill_weread_gaps.py",
+      "scripts/tools/daily_run.py",
+      "scripts/tools/exception_policy.py",
+      "scripts/tools/online_acceptance.py",
+      "scripts/tools/weread_common.py",
+      "scripts/tools/weread_credentials.py",
+      "scripts/tools/weread_quota_guard.py",
+      "scripts/tools/weread_probe_guard.py",
+      "scripts/tools/weread_response.py",
+      "scripts/tools/longrun_code_guard.py",
+      "scripts/tools/weread_bounded_slice.py",
+      "scripts/tools/weread_slice_runner.py",
+      "scripts/tools/weread_reconcile.py",
+      "scripts/tools/weread_stage0.py",
+      "scripts/tools/ledger_repair.py",
+      "scripts/tools/weekly_reports.py"
+    ]
+  },
+  "file_guard": {
+    "mode": "head",
+    "files": [],
+    "manifest": ""
+  },
+  "module_registry": {
+    "dir": "scripts/tools",
+    "baseline": "config/module_registry_baseline.json"
+  },
+  "docs": {
+    "checks": [
+      {
+        "path": "docs/迁移记录_规则路由收敛_2026-12-14.md",
+        "contains": [
+          "python scripts/tools/rule_router.py",
+          "python scripts/tools/verify_pipeline.py --offline",
+          "SELFTEST PASS (29 checks, 9 ROUTE_CASES)",
+          "FAIL=0 WARN=4"
+        ]
+      },
+      {
+        "path": "docs/evidence/ticket24-offline-ci.md",
+        "contains": [
+          "check_all.py",
+          "回滚步骤",
+          "未调用 IMA API"
+        ]
+      },
+      {
+        "path": "docs/evidence/ticket24-online-gate-plan.md",
+        "contains": [
+          "未启用",
+          "workflow_dispatch",
+          "self-hosted"
+        ]
+      }
+    ],
+    "contracts": [
+      {
+        "name": "rules-v6-authority",
+        "assertions": [
+          {
+            "path": "scripts/monitor/classify_rules.json",
+            "json": [
+              {
+                "pointer": "$.version",
+                "equals": 6
+              },
+              {
+                "pointer": "$.rules",
+                "length": 31
+              },
+              {
+                "pointer": "$.keys",
+                "equals": [
+                  "version",
+                  "updated",
+                  "min_age_seconds",
+                  "unknown_time_policy",
+                  "unknown_time_note",
+                  "default_target",
+                  "bad_titles",
+                  "rules",
+                  "changelog"
+                ]
+              },
+              {
+                "pointer": "$.rules[*].keys",
+                "equals": [
+                  "target",
+                  "keywords"
+                ]
+              },
+              {
+                "pointer": "$.min_age_seconds",
+                "equals": 900
+              },
+              {
+                "pointer": "$.unknown_time_policy",
+                "equals": "allow_with_warning"
+              }
+            ]
+          },
+          {
+            "path": "docs/迁移记录_规则路由收敛_2026-12-14.md",
+            "contains": [
+              "v6，规则 31 条",
+              "`min_age_seconds`",
+              "`unknown_time_policy`",
+              "`unknown_time_note`"
+            ]
+          },
+          {
+            "path": "_index.md",
+            "contains": [
+              "v6：31 条规则"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "governance-decisions",
+        "assertions": [
+          {
+            "path": "docs/evidence/ticket27-governance-decisions.json",
+            "json": [
+              {
+                "pointer": "$.decisions",
+                "length": 5
+              },
+              {
+                "pointer": "$.decisions[*].id",
+                "equals": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19
+                ]
+              },
+              {
+                "pointer": "$.decisions[*].source",
+                "equals": [
+                  "https://github.com/yyang2007/ima-organize/issues/15",
+                  "https://github.com/yyang2007/ima-organize/issues/16",
+                  "https://github.com/yyang2007/ima-organize/issues/17",
+                  "https://github.com/yyang2007/ima-organize/issues/18",
+                  "https://github.com/yyang2007/ima-organize/issues/19"
+                ]
+              },
+              {
+                "pointer": "$.schema_version",
+                "equals": 2
+              },
+              {
+                "pointer": "$.refresh.command",
+                "equals": "python scripts/tools/refresh_governance_decisions.py --check"
+              },
+              {
+                "pointer": "$.research_issues_excluded",
+                "equals": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "path": "docs/evidence/ticket27-consistency.md",
+            "contains": [
+              "共 5 项决策",
+              "issues/15",
+              "issues/16",
+              "issues/17",
+              "issues/18",
+              "issues/19",
+              "#10–#14",
+              "回滚步骤",
+              "`target / keywords`"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "config": "config/terminology_rules.json"
+  },
+  "shelf_first": {
+    "globs": [
+      "scripts/tools/*.py",
+      "_automation_runs/*/plan_b_md_backfill.py"
+    ],
+    "exempt": ["scripts/tools/weread_credentials.py"]
+  },
+  "longrun_fingerprint": {
+    "globs": [
+      "_automation_runs/*/*.py",
+      "scripts/tools/*.py"
+    ],
+    "baseline": "config/longrun_fingerprint_baseline.json"
+  }
+}
