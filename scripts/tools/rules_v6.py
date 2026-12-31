@@ -14,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(r'D:/IMA整理')
+ROOT = Path(r'<repo_root>')
 sys.path.insert(0, str(ROOT / 'scripts' / 'tools'))
 import rule_router as rr  # noqa: E402
 

@@ -119,7 +119,7 @@ def main():
 
     if ok2:
         print("\nRESULT=REVIVABLE")
-        Path(r"D:/IMA整理/_automation_runs/2026-12-10/account2_renewed.json").write_text(
+        Path(r"<repo_root>/_automation_runs/2026-12-10/account2_renewed.json").write_text(
             json.dumps({"ok": True, "cookie": jstr(merged), "vid": a.get("vid"),
                         "name": a.get("name")}, ensure_ascii=False, indent=2),
             encoding="utf-8")

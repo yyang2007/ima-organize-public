@@ -1,11 +1,11 @@
 ---
 name: ima-ops
-description: "IMA 知识库整理项目（D:/IMA整理）的运维与验收约定：线上验收门槛、外部接口 silent-success 测试、固定 CLI 运维入口、长跑批处理监控与自动修复、通用技能只读边界。用于该项目的 ticket 实现与验收、批量补入、凭据/台账修复和后台监控。"
+description: "IMA 知识库整理项目（<repo_root>）的运维与验收约定：线上验收门槛、外部接口 silent-success 测试、固定 CLI 运维入口、长跑批处理监控与自动修复、通用技能只读边界。用于该项目的 ticket 实现与验收、批量补入、凭据/台账修复和后台监控。"
 ---
 
 # IMA 运维与验收约定
 
-适用仓库：`D:/IMA整理`（`yyang2007/ima-organize-public`）。本技能只记录项目约定；`~/.workbuddy/skills` 下的通用插件技能保持原样，不要直接把项目经验写进去。
+适用仓库：`<repo_root>`（`yyang2007/ima-organize-public`）。本技能只记录项目约定；`~/.workbuddy/skills` 下的通用插件技能保持原样，不要直接把项目经验写进去。
 
 ## 1. Ticket 与线上验收门槛
 

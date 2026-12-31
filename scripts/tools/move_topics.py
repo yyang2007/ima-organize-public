@@ -13,7 +13,7 @@
 - ADR-0003：若搬移改写 state.imported 键（由 ``--url-rewrites`` 提供证据），
   必须先 append-only 写 ``url_ledger.jsonl``，再写 state 副本；顺序记入 events。
 - 消费 #29 的 ima-snapshot/v1 枚举快照（避免重复枚举）与 #30 的规则文件
-  （hit_keyword / 专题目标），不读取主工作区 D:/IMA整理。
+  （hit_keyword / 专题目标），不读取主工作区 <repo_root>。
 
 用法：
   # 1) 默认 dry-run：产物 topic_move_plan.csv + topic_move_plan.json（含 sha256）

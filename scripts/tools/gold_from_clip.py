@@ -15,7 +15,7 @@
 import argparse, csv, io, json, re, subprocess, sys, time
 from pathlib import Path
 
-ROOT = Path(r'D:/IMA整理')
+ROOT = Path(r'<repo_root>')
 BLIND = ROOT / 'data' / 'gold' / 'gold_60_blind.csv'
 HEAD = ['序号', '标题', '一级夹(填①-⑦)', '二级夹(可留空/写不确定)', '备注']
 CODES = set('①②③④⑤⑥⑦')

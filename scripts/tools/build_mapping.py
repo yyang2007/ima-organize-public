@@ -15,7 +15,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r'D:\IMA整理')
+ROOT = Path(r'<repo_root>')
 RULES = ROOT / 'scripts' / 'monitor' / 'classify_rules.json'
 OUT_DIR = ROOT / 'outputs'
 STATE_MONITOR = Path(r'<session_dir>\monitor\state.json')
@@ -208,7 +208,7 @@ def main():
         'fallback_titles': [r[3] for r in fb_rows][:10],
     }
     try:
-        sp = Path('D:/IMA整理/data/stats')
+        sp = Path('<repo_root>/data/stats')
         sp.mkdir(parents=True, exist_ok=True)
         (sp / 'last_mapping.json').write_text(
             json.dumps(report, ensure_ascii=False, indent=1), encoding='utf-8')

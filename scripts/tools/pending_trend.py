@@ -22,7 +22,7 @@ from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r"D:\IMA整理")
+ROOT = Path(r"<repo_root>")
 MONITOR = Path(r"<session_dir>\monitor")
 STATE = MONITOR / "state.json"
 LEDGER = ROOT / "_automation_runs" / "ledger" / "pending_urls.jsonl"

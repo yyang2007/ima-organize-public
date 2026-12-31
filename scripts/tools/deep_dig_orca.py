@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import sqlite3, json, re, html as H
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
 
 def norm(s):
     s = re.sub(r'https?://\S+', '', (s or '').lower())

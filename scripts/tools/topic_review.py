@@ -20,7 +20,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-OUTDIR = Path(r'D:\IMA整理\outputs')
+OUTDIR = Path(r'<repo_root>\outputs')
 DATE = datetime.now().strftime('%Y-%m-%d')
 
 # 主题词（标题/摘要匹配，小写）

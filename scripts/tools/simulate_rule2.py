@@ -8,7 +8,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(r'D:/IMA整理')
+ROOT = Path(r'<repo_root>')
 CSV = ROOT / 'outputs' / '未分类_残留归位_2026-12-12_补跑.csv'
 RULES = ROOT / 'scripts' / 'monitor' / 'classify_rules.json'
 sys.path.insert(0, str(ROOT / 'scripts' / 'tools'))

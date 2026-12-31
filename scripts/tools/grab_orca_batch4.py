@@ -4,8 +4,8 @@
 新 md 文件名不带序号，杜绝重复源头。不写 IMA。"""
 import json, re, html as H, subprocess, time, os
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
-MD_DIR = 'D:/IMA整理/outputs/orca_md'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
+MD_DIR = '<repo_root>/outputs/orca_md'
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
 def norm(s):
@@ -48,10 +48,10 @@ print('夹内基线=', len(cur_titles), '归一化唯一=', len(have))
 
 # 旧池22条
 import importlib.util
-spec = importlib.util.spec_from_file_location('bwc', 'D:/IMA整理/scripts/tools/build_websearch_candidates.py')
+spec = importlib.util.spec_from_file_location('bwc', '<repo_root>/scripts/tools/build_websearch_candidates.py')
 bwc = importlib.util.module_from_spec(spec)
 # 只取 candidates 常量，不执行主逻辑：手动解析
-src = open('D:/IMA整理/scripts/tools/build_websearch_candidates.py', encoding='utf-8').read()
+src = open('<repo_root>/scripts/tools/build_websearch_candidates.py', encoding='utf-8').read()
 m = re.search(r'candidates = \[(.*?)\n\]', src, re.S)
 old_urls = re.findall(r'"url":\s*"([^"]+)"', m.group(1))
 print('旧池URL=', len(old_urls))

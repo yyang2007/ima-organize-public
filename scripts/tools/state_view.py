@@ -20,9 +20,9 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(r'D:\IMA整理')
+ROOT = Path(r'<repo_root>')
 STATE_MONITOR = Path(r'<session_dir>\monitor\state.json')
-CONFIG = Path(os.environ.get('IMA_CONFIG', r'D:/IMA整理/scripts/monitor/config.json'))
+CONFIG = Path(os.environ.get('IMA_CONFIG', r'<repo_root>/scripts/monitor/config.json'))
 
 sys.path.insert(0, str(Path(__file__).parent))
 from ima import Ima, ImaError  # noqa: E402

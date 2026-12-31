@@ -3,8 +3,8 @@
 """审计错放候选二次复核：强审计域词 + 排除技术/投资主体词，剔除假阳性。"""
 import csv, collections
 
-SRC = 'D:/IMA整理/_automation_runs/2026-12-07/audit_misplaced_miss.csv'
-OUT = 'D:/IMA整理/_automation_runs/2026-12-07'
+SRC = '<repo_root>/_automation_runs/2026-12-07/audit_misplaced_miss.csv'
+OUT = '<repo_root>/_automation_runs/2026-12-07'
 
 # 明确的审计/侦查/财会强主体词（标题含其一且无排除词 → 高置信）
 STRONG = ['审计', '内审', '经责', '经济责任', '稽查', '金税', '财税', '发票', '报销',

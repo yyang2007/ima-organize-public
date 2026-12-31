@@ -38,7 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from write_gateway import gate_og_url  # noqa: E402  (spec #34/#38: 唯一写前门禁判据)
 
-ROOT = Path(r"D:\IMA整理")
+ROOT = Path(r"<repo_root>")
 WEMP_ROOT = Path(r"<session_dir>\we-mp-rss")
 MONITOR = Path(r"<session_dir>\monitor")
 STATE = MONITOR / "state.json"

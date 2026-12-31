@@ -3,9 +3,9 @@
 import csv, json, sys
 from pathlib import Path
 
-RUN = Path(r'D:\IMA整理\_automation_runs\2026-12-10')
+RUN = Path(r'<repo_root>\_automation_runs\2026-12-10')
 LIST = Path(sys.argv[1]) if len(sys.argv) > 1 else RUN / 'uncat_now.json'
-OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(r'D:\IMA整理\outputs\未分类_长token修复归位_2026-12-10.csv')
+OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(r'<repo_root>\outputs\未分类_长token修复归位_2026-12-10.csv')
 
 QUANT_KW = ['量化', '策略', '因子', '回测', '模型', '信号', '择时', '仓位', '风控', '统计', '规律', '期望值', '胜率']
 MIND_KW = ['心法', '认知', '情绪', '心态', '纪律', '亏损', '盈利', '交易者', '人性']
@@ -46,7 +46,7 @@ def route(account, title):
 
 
 # URL -> 真标题/账号（来自 fetch 进度）
-src = json.loads(Path(r'D:\IMA整理\outputs\longtoken_url_progress.json').read_text(encoding='utf-8'))
+src = json.loads(Path(r'<repo_root>\outputs\longtoken_url_progress.json').read_text(encoding='utf-8'))
 by_url = {}
 for k, v in src.items():
     if v.get('url'):

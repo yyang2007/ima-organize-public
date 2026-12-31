@@ -3,7 +3,7 @@
 import json, os, time, urllib.request, urllib.parse
 
 BASE = 'http://127.0.0.1:8001'
-OUT = 'D:/IMA整理/_automation_runs/2026-12-09'
+OUT = '<repo_root>/_automation_runs/2026-12-09'
 
 def login():
     data = urllib.parse.urlencode({'username': os.environ.get('WEMP_ADMIN_USER', ''), 'password': os.environ.get('WEMP_ADMIN_PASS', '')}).encode()

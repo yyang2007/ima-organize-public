@@ -1,4 +1,4 @@
-process.env.NODE_PATH = 'D:/IMA整理/_pw_probe/node_modules';
+process.env.NODE_PATH = '<repo_root>/_pw_probe/node_modules';
 require('module').Module._initPaths();
 const { chromium } = require('playwright');
 const fs = require('fs');

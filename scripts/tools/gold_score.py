@@ -12,7 +12,7 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(r'D:\IMA整理')
+ROOT = Path(r'<repo_root>')
 GOLD = ROOT / 'data' / 'gold'
 KBS = ['①', '②', '③', '④', '⑤', '⑥', '⑦']
 

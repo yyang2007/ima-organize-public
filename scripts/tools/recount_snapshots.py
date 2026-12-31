@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 TOKEN_RE = re.compile(r"mp\.weixin\.qq\.com/s/([A-Za-z0-9_-]{40,})")
-R = Path(r"D:/IMA整理/_automation_runs/2026-12-09")
+R = Path(r"<repo_root>/_automation_runs/2026-12-09")
 CUR = Path(r"<session_dir>/monitor/state.json")
 
 snaps = {

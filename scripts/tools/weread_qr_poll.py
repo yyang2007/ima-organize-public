@@ -32,7 +32,7 @@ while time.time() < deadline:
             last_msg = msg
         if login_ok:
             print('LOGIN_SUCCESS data=' + json.dumps(data.get('data', {}), ensure_ascii=False)[:500], flush=True)
-            with open('D:/IMA整理/_automation_runs/2026-12-09/weread_login_result.json', 'w', encoding='utf-8') as f:
+            with open('<repo_root>/_automation_runs/2026-12-09/weread_login_result.json', 'w', encoding='utf-8') as f:
                 json.dump(data, f, ensure_ascii=False, indent=2)
             break
     except Exception as e:

@@ -2,7 +2,7 @@
 """只读汇总流水线状态：state.imported、url_ledger 会计、pending、inventory 与最近 run。
 
 用法：
-    python scripts/tools/pipeline_status.py --run-root D:/IMA整理
+    python scripts/tools/pipeline_status.py --run-root <repo_root>
     python scripts/tools/pipeline_status.py --run-root . --state ... --ledger-dir ... --inventory ...
 只读，不写任何文件；不调用 IMA API、不联网。
 退出码：0=输出成功；2=输入/路径错误。

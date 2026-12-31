@@ -11,7 +11,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(r'D:/IMA整理')
+ROOT = Path(r'<repo_root>')
 RULES = ROOT / 'scripts' / 'monitor' / 'classify_rules.json'
 CONFIG = Path(os.environ.get('IMA_CONFIG', str(ROOT / 'scripts' / 'monitor' / 'config.json'))).expanduser()
 sys.path.insert(0, str(Path(__file__).resolve().parent))

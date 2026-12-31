@@ -27,8 +27,8 @@ import sys
 import time
 from pathlib import Path
 
-OUT_DIR = Path(r"D:\IMA整理\outputs")
-ROOT = Path(r"D:\IMA整理\scripts\tools")
+OUT_DIR = Path(r"<repo_root>\outputs")
+ROOT = Path(r"<repo_root>\scripts\tools")
 IMPORT_TOOL = ROOT / "search_import_urls.py"
 
 

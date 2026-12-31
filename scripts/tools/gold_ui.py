@@ -11,7 +11,7 @@
 import csv, json, sys
 from pathlib import Path
 
-ROOT = Path(r'D:/IMA整理')
+ROOT = Path(r'<repo_root>')
 GOLD = ROOT / 'data' / 'gold'
 
 

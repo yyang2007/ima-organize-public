@@ -15,7 +15,7 @@ seams exist:
                is then FIXTURE-DERIVED and is explicitly labelled as such; it is
                never passed off as a verified live-network result.
 
-All paths are CLI-injected; no D:/IMA整理 hardcoding.
+All paths are CLI-injected; no <repo_root> hardcoding.
 """
 import argparse
 import json

@@ -3,7 +3,7 @@
 
 用法:
   cd <session_dir>/we-mp-rss
-  .venv/Scripts/python.exe D:/IMA整理/scripts/tools/backfill_weread_full.py MP_WXS_xxx "公众号名" [max_pages]
+  .venv/Scripts/python.exe <repo_root>/scripts/tools/backfill_weread_full.py MP_WXS_xxx "公众号名" [max_pages]
 
 依赖 we-mp-rss venv（requests 等）。以 DB.add_article(check_exist=True) 去重。
 """

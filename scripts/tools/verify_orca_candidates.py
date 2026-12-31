@@ -2,7 +2,7 @@
 """验证 Orca 候选 URL 有效性，提取页面真实标题(msg_title/og:title)，过滤过期/验证页。"""
 import json, subprocess, re, time, sys
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 
 cands = json.load(open(RUN + '/orca_new_candidates.json', encoding='utf-8'))

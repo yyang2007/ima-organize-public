@@ -19,7 +19,7 @@ import random
 import sys
 from pathlib import Path
 
-ROOT = Path(r'D:\IMA整理')
+ROOT = Path(r'<repo_root>')
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ima import Ima, ImaError  # noqa: E402
 import build_mapping as bm        # noqa: E402

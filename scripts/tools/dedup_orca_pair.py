@@ -2,7 +2,7 @@
 """对比两条标题雷同的候选正文首段，判断是否同一篇。只读。"""
 import json, re, subprocess, hashlib
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 final = json.load(open(RUN + '/orca_websearch_final.json', encoding='utf-8'))
 

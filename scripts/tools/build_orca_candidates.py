@@ -4,7 +4,7 @@ import json
 import re
 import csv
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
 
 
 def norm(s):
@@ -64,7 +64,7 @@ json.dump(clean, open(RUN + '/orca_new_candidates.json', 'w', encoding='utf-8'),
 cand = clean
 
 # 输出 CSV 供 import_urls/核验
-with open('D:/IMA整理/outputs/Orca真链补入清单_2026-12-12.csv', 'w', encoding='utf-8-sig', newline='') as f:
+with open('<repo_root>/outputs/Orca真链补入清单_2026-12-12.csv', 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.writer(f)
     w.writerow(['title', 'url', 'date', 'source'])
     for x in cand:

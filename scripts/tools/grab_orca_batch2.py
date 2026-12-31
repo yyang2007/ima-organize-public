@@ -4,8 +4,8 @@
 """
 import json, re, html as H, subprocess, time, datetime, os
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
-MD_DIR = 'D:/IMA整理/outputs/orca_md'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
+MD_DIR = '<repo_root>/outputs/orca_md'
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
 def norm(s):

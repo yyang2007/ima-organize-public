@@ -3,7 +3,7 @@ import sqlite3, csv, re
 DB = r'<session_dir>\we-mp-rss\data\db.db'
 conn = sqlite3.connect(DB)
 
-rows = list(csv.DictReader(open(r'D:/IMA整理/outputs/微信公众平台空壳11条_URL清单.csv', encoding='utf-8-sig')))
+rows = list(csv.DictReader(open(r'<repo_root>/outputs/微信公众平台空壳11条_URL清单.csv', encoding='utf-8-sig')))
 bare_url = 'https://mp.weixin.qq.com/s?__biz=MzU2MTEzMjY4OQ==&mid=2247486982&idx=1'
 targets = [(r['media_id'], r['url'], '空壳') for r in rows]
 targets.append(('', bare_url, '裸URL'))
@@ -34,7 +34,7 @@ for mid, url, kind in targets:
     print(f"[{kind}] {rec['ima_mid']} | DB标题={rec['db_title']} | 正文={rec['content_len']}/{rec['html_len']} 摘要={rec['desc_len']}")
     print(f"    DB url: {rec['db_url']}")
 
-with open(r'D:/IMA整理/outputs/最终12条_DB对照_2026-12-10.csv', 'w', encoding='utf-8-sig', newline='') as f:
+with open(r'<repo_root>/outputs/最终12条_DB对照_2026-12-10.csv', 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys()))
     w.writeheader()
     w.writerows(out)

@@ -2,7 +2,7 @@
 """汇总 WebSearch 命中的微信永久链，抓真实标题验证，与专题夹现有标题去重，产出候选清单。不写 IMA。"""
 import json, re, subprocess, time, csv
 
-RUN = 'D:/IMA整理/_automation_runs/2026-12-12'
+RUN = '<repo_root>/_automation_runs/2026-12-12'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 
 # WebSearch 命中的微信永久链（带参链 __biz&mid&idx&sn 或短链 s/xxxx）

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import requests
 
-TOKEN = Path(r"D:/IMA整理/_automation_runs/2026-12-10/token.txt").read_text().strip()
+TOKEN = Path(r"<repo_root>/_automation_runs/2026-12-10/token.txt").read_text().strip()
 BASE = "http://127.0.0.1:8001/api/v1/wx/weread"
 H = {"Authorization": f"Bearer {TOKEN}"}
 LIC = Path(r"<session_dir>/we-mp-rss/data/wx.lic")

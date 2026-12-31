@@ -1,11 +1,11 @@
-process.env.NODE_PATH = 'D:/IMA整理/_pw_probe/node_modules';
+process.env.NODE_PATH = '<repo_root>/_pw_probe/node_modules';
 require('module').Module._initPaths();
 const { chromium } = require('playwright');
 const fs = require('fs');
 // 用法: node wechat_search_multi.js [输出路径] [关键词1] [关键词2] ...
 // 不传参数则用默认关键词与默认输出路径（向后兼容）
 const argv = process.argv.slice(2);
-const outPath = argv[0] && argv[0].endsWith('.json') ? argv[0] : 'D:/IMA整理/outputs/wx_headed_multi.json';
+const outPath = argv[0] && argv[0].endsWith('.json') ? argv[0] : '<repo_root>/outputs/wx_headed_multi.json';
 const queries = argv.length && !(argv[0] && argv[0].endsWith('.json'))
   ? argv
   : (argv.length > 1 ? argv.slice(1) : ['Orca Agent 编程', 'Orca 开源 IDE', 'Orca 多智能体', 'Orca 实战教程']);

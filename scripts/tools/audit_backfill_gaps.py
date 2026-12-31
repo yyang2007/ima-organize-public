@@ -5,7 +5,7 @@ import json
 import collections
 
 M = '<session_dir>/monitor'
-RUN = 'D:/IMA整理/_automation_runs/2026-12-10'
+RUN = '<repo_root>/_automation_runs/2026-12-10'
 
 cfg = json.load(open(M + '/config.json', encoding='utf-8'))
 accs = [a['name'] for a in cfg['accounts']]
@@ -54,7 +54,7 @@ for r in rows:
 json.dump(
     [{'account': r[0], 'history_found': r[1], 'ima': r[2], 'gap': r[3], 'source': r[4], 'status': r[5]}
      for r in rows],
-    open('D:/IMA整理/_automation_runs/2026-12-12/backfill_audit.json', 'w', encoding='utf-8'),
+    open('<repo_root>/_automation_runs/2026-12-12/backfill_audit.json', 'w', encoding='utf-8'),
     ensure_ascii=False, indent=1,
 )
 print('\n有历史发现记录账号数=', sum(1 for r in rows if r[1] > 0))
