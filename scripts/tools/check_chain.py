@@ -7,6 +7,7 @@ Exit codes: 0=all checks passed, 1=fixture/check failure, 2=config/input error.
 import argparse
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -121,10 +122,8 @@ def validate_fixtures(root, paths):
 
 def validate_portability(root):
     forbidden = (
-        "/".join(("D:", "IMA整理")),
-        "\\".join(("D:", "IMA整理")),
-        "/".join(("C:", "Users", "Administrator")),
-        "\\".join(("C:", "Users", "Administrator")),
+        re.compile(r"D:[\\/]+IMA[\\/]*整理", re.IGNORECASE),
+        re.compile(r"C:[\\/]+Users[\\/]+Administrator", re.IGNORECASE),
     )
     hits = []
     for rel in PORTABLE_FILES:
@@ -133,7 +132,7 @@ def validate_portability(root):
             hits.append(f"{rel}: MISSING")
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
-        if any(item in text for item in forbidden):
+        if any(rx.search(text) for rx in forbidden):
             hits.append(f"{rel}: DEVELOPER_ABSOLUTE_PATH")
     example = root / "config" / "credentials.example.env"
     if not example.exists():

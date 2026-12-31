@@ -20,7 +20,7 @@ CONSUMER_LOGS = {
 }
 AUDIT_HINTS = ("guard", "archive", "migration", "rehearsal", "step4", "fix_longtoken", "fix_long_token", "settle", "ingest")
 DEBUG_HINTS = ("skey", "token", "cookie", "qr_poll", "login", "probe", "diag", "refresh", "fetch_urls")
-HARDCODED_PATHS = ("D:/WorkBuddy", "C:/Users/Administrator")
+HARDCODED_PATHS = ("D:/WorkBuddy", "C:/Users/Administrator", "D:/IMA整理", r"D:\IMA整理")
 EXACT_REFERENCES = {
     "_automation_runs/2026-11-28/move_600.log": ["outputs/未分类_搬运结果.md:35"],
     "_automation_runs/2026-11-28/stage4.log": ["_automation_runs/2026-11-28/run.md:87"],
