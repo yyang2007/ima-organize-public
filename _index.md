@@ -51,7 +51,7 @@
 
 2026-11-29 12:36 合并退役：
 
-- `a06764ba-5fcd-4805-ba57-ec6a6985202a`「公众号文章监控入库（修复版）」原 08:00 ACTIVE 任务已删除，其采集逻辑（8001 we-mp-rss 鉴权 / skey / mps/update / 坏链修复 / sync_from_wemp.py --days 2 / WebSearch 回退 / import_urls）整体并入 v4 阶段 0。删除原因：与统一任务双生产者写同一 state.json、同一未分类库，且 cwds 分散（原为 `D:\WorkBuddy\automation-2026-11-27-10-55-39`）。
+- `a06764ba-5fcd-4805-ba57-ec6a6985202a`「公众号文章监控入库（修复版）」原 08:00 ACTIVE 任务已删除，其采集逻辑（8001 we-mp-rss 鉴权 / skey / mps/update / 坏链修复 / sync_from_wemp.py --days 2 / WebSearch 回退 / import_urls）整体并入 v4 阶段 0。删除原因：与统一任务双生产者写同一 state.json、同一未分类库，且 cwds 分散（原为 `<session_dir>`）。
 
 ## 关键变更
 
